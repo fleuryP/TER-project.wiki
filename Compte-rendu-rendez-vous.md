@@ -67,7 +67,7 @@ _Avec Jérôme Gensel et Samandar Ibragimov_.
 On se pose la question de l'interrogation des données selon la dimension spatiale, temporelle, les deux, avec un point de vue  (familial, résidentiel, professionnel, voyage).
 Intégration de la granularité dans la dimension temporelle grâce à des 'périodes'. Pour la dimension spatiale, définitions de municipalités, départements, régions (,pays? => dimension voyage).
 L'âge est possiblement une donnée particulière, peut-on l'afficher dès lors qu'on affiche une trajectoire (épisodes/événements) ?
-**Conclusion : **théoriquement, nombre infini? de requêtes, on doit trouver les questions pertinentes pour chaque trajectoire.     
+**Conclusion :** théoriquement, nombre infini? de requêtes, on doit trouver les questions pertinentes pour chaque trajectoire.     
 Objectifs :    
 0)	Vérifier la correspondance des données csv et de la base de données    
 1)	Passer 2 à 3 semaines à se questionner sur les requêtes et l'interface qui va avec    
@@ -87,15 +87,14 @@ On continue dans la même voie.
 *Avec Camille Bernard, Jérôme Gensel, Samandar Ibragimov et Marlène Villanova-Oliver*    
 Modification de la table familiale_episode qui ne convient pas. « On a une succession d’épisode qui se caractérise par un lieu de vie, un nouvel épisode arrive si on change de lieu de vie. »
 En effet, pour résidentielle on n’a qu’un seul attribut, mais pour familial on a plusieurs attributs primaires qui sont « nbParent », « nbEnfants », « Statut Marital ».
-    
 **Solution :**    
 Le rang est dangereux : il faut créer des id entre épisodes et événements : faire à la place du rang dans la table "event" une colonne clé étrangère qui référence la clé primaire de l'épisode.
 Dans un même épisode on aura plusieurs attributs : marié, un enfant, un décès la même année = un épisode avec plusieurs attributs.
     
 **Point sur l’organisation :**    
 Salwa et Maxime travaillent sur l'app : du maquettage.
-Célia et Pierre travaillent sur les requêtes et le schéma de la BD.
-Incohérence dans les données
+Célia et Pierre travaillent sur les requêtes et le schéma de la BD.    
+**Incohérence dans les données**
 On a des parents biologiques qui sont mort 5 avant la naissance de leurs enfants, on fait remonter l’information.
     
 ## **Réunion du 13/05/22**
