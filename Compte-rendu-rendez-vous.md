@@ -85,7 +85,7 @@ On continue dans la même voie.
     
 ## **Réunion du 11/05/22**
 *Avec Camille Bernard, Jérôme Gensel, Samandar Ibragimov et Marlène Villanova-Oliver*    
-**Problème **    
+**Problème :**    
 Modification de la table familiale_episode qui ne convient pas. « On a une succession d’épisode qui se caractérise par un lieu de vie, un nouvel épisode arrive si on change de lieu de vie. »
 En effet, pour résidentielle on n’a qu’un seul attribut, mais pour familial on a plusieurs attributs primaires qui sont « nbParent », « nbEnfants », « Statut Marital ».    
 **Solution :**    
