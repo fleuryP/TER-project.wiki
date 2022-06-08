@@ -29,7 +29,7 @@ Explication de la réunion avec M.Pellier.
 On a plusieurs trajectoires qui se ressemble beaucoup pour le moment car on a peu d’information mais si on rajoute des informations les trajectoires ne seront plus les mêmes. 
 Ajout de la table Localisation qui permet de stocker tous les différents lieux.
     
-## **Réunion du 14/03/22 **
+## **Réunion du 14/03/22**
 _Avec Damien Pellier._    
 Présentation des changements pris en compte suite a la dernière réunion.     
 On doit mettre à jour la documentation par rapport a ce que l’on a fait jusqu’à maintenant.
@@ -79,16 +79,16 @@ Présentation de la base de données a tout le monde et explication de celle-ci.
 La vérification a été effectué, problème la table familiale_episode est à changer.
     
 ## **Réunion du 09/05/22**
-*Avec Jérôme Gensel et Samandar Ibragimov *    
+*Avec Jérôme Gensel et Samandar Ibragimov*    
 Récapitulatif rapide de ce qui a été fait pour Maxime.
 On continue dans la même voie.
     
 ## **Réunion du 11/05/22**
-*Avec Camille Bernard, Jérôme Gensel, Samandar Ibragimov et Marlène Villanova-Oliver *    
+*Avec Camille Bernard, Jérôme Gensel, Samandar Ibragimov et Marlène Villanova-Oliver*    
 Modification de la table familiale_episode qui ne convient pas. « On a une succession d’épisode qui se caractérise par un lieu de vie, un nouvel épisode arrive si on change de lieu de vie. »
 En effet, pour résidentielle on n’a qu’un seul attribut, mais pour familial on a plusieurs attributs primaires qui sont « nbParent », « nbEnfants », « Statut Marital ».
     
-**Solution : **    
+**Solution :**    
 Le rang est dangereux : il faut créer des id entre épisodes et événements : faire à la place du rang dans la table "event" une colonne clé étrangère qui référence la clé primaire de l'épisode.
 Dans un même épisode on aura plusieurs attributs : marié, un enfant, un décès la même année = un épisode avec plusieurs attributs.
     
@@ -116,7 +116,7 @@ Disons au moins une requête par type de donnée renvoyée
     * Pour une personne (ex : nombre d’enfants)
     * Pour la population (ex : répartition de la population selon le nombre d’enfants)
 Pour chaque type de requête, faire un exemple de requête simple (peu de paramètres) et un exemple complexe. Et aussi faire jouer les éléments temporels pour faire varier les résultats.
-    
+     
 ## **Réunion du 07/06/22**
 *Avec Jérôme Gensel, Samandar Ibragimov et Marlène Villanova-Oliver*    
 Présentation de l’interface faite en Vue.js.
