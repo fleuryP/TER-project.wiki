@@ -121,5 +121,17 @@ Pour chaque type de requête, faire un exemple de requête simple (peu de param�
 *Avec Jérôme Gensel, Samandar Ibragimov et Marlène Villanova-Oliver*    
 Présentation de l’interface faite en Vue.js.
 Ok mais il faut que les fenêtres puissent se déplier. 
+    
+## **Réunion du 10/06/22**
+*Avec Camille Bernard, Jérôme Gensel et Marlène Villanova-Oliver*     
+Explication de ce qui a été fait et de la répartition des tâches. Soit Salwa sur les lignes de vie, célia sur les documents à rendre. Pierre et Maxime sur le frontend pour l'utilisation des données.    
+Problème, les lignes de vie ne correspondent pas a ce qui est voulu. Solution, prendre un autre timeline.
+Information concernant le serveur pour la base de donnée, la demande a été faite. 
+Conseil concernant les documents.
+     
+## **Réunion du 15/06/22**
+*Avec Camille Bernard et Marlène Villanova-Oliver*     
+Présentation de l'application avec nouveau template pour les lignes de vie, c'est mieux.
+Consil concernant les documents et ce qu'il faut dire ou ne pas dire. 
 
 
