@@ -117,12 +117,12 @@ Disons au moins une requête par type de donnée renvoyée
     * Pour la population (ex : répartition de la population selon le nombre d’enfants)
 Pour chaque type de requête, faire un exemple de requête simple (peu de paramètres) et un exemple complexe. Et aussi faire jouer les éléments temporels pour faire varier les résultats.
       
-## **Réunion du 31/07/22**      
+## **Réunion du 31/05/22**      
 *Avec Samandar Ibragimov*       
 Présentation de la première vue du prototype + explication de la répartition du travail :
 * Pierre s'occupe de Vue.js
 * Salwa s'occupe des trajectoires de vie
-* Célia et Maxime s'occupe de l'implémentation des requetes dans le Vue
+* Célia et Maxime s'occupe de l'implémentation des requetes dans le Vue     
 On continue comme ca.
        
 ## **Réunion du 01/06/22**     
